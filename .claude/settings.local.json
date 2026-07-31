@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack)"
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const names = ['ThermometerSnowflake','Thermometer','Snowflake','Wifi','Tv','ShowerHead','Shower','BedSingle','Bed','Toilet','Flower2','Flower','Panorama','ScanEye','Flame','Car','CookingPot','Cooking','ChefHat','ConciergeBell','Concierge','Sparkles','Shirt','Map','Coffee','Wine','UtensilsCrossed']; names.forEach\\(n => console.log\\(n, ':', n in l ? 'OK' : 'MISSING'\\)\\)\")",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); ['ScanEye','View','Landmark','Mountain','Image','Landscape','Eye','Binoculars','Camera'].forEach\\(n => console.log\\(n, ':', n in l ? 'OK' : 'MISSING'\\)\\)\")"
     ]
   }
 }
